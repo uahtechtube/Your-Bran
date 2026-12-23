@@ -1,0 +1,1495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- =========================================================
+       SEO META TAGS (CHANGE BRAND NAME & DESCRIPTION HERE)
+       ========================================================= -->
+  <title>Your Brand | Luxury & Traditional Fashion Boutique in Maiduguri</title>
+  <meta name="description" content="Shop quality Men’s Senator Wear, Ankara Gowns, Abayas, Kaftans, Agbada, and modest wear at Your Brand in Maiduguri, Nigeria. Fast delivery & pay on delivery." />
+  <meta name="keywords" content="fashion boutique Maiduguri, Senator wear Maiduguri, Ankara gown Borno, Abaya Maiduguri, Kaftan Nigeria, Agbada, Your Brand fashion" />
+  <meta name="author" content="Your Brand" />
+  <meta property="og:title" content="Your Brand — Dress Well. Look Your Best." />
+  <meta property="og:description" content="Curated Nigerian & modest fashion in Maiduguri. Order easily on WhatsApp with fast delivery and pay on delivery." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0F3D2E" />
+
+  <!-- Google Fonts: Playfair Display & Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <style>
+    /* =========================================================
+       DESIGN TOKENS (DEEP GREEN, CREAM & GOLD PALETTE)
+       ========================================================= */
+    :root {
+      --green-deep: #0F3D2E;
+      --green-mid: #175440;
+      --green-soft: #E8F1ED;
+      --whatsapp-green: #1FAF59;
+      --whatsapp-green-dark: #168C45;
+      --cream-bg: #FAF6EE;
+      --cream-card: #FFFFFF;
+      --cream-warm: #F2E9D8;
+      --gold: #C89F45;
+      --gold-light: #DFBE74;
+      --text-dark: #1C2621;
+      --text-muted: #56635C;
+      --border-soft: #E6DEC8;
+      --shadow-sm: 0 4px 14px rgba(15, 61, 46, 0.06);
+      --shadow-md: 0 10px 28px rgba(15, 61, 46, 0.1);
+      --shadow-lg: 0 18px 40px rgba(15, 61, 46, 0.14);
+      --radius-sm: 10px;
+      --radius-md: 16px;
+      --radius-pill: 999px;
+      --transition: 0.28s ease;
+    }
+
+    /* =========================================================
+       RESET & BASE STYLES (MOBILE-FIRST)
+       ========================================================= */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      font-family: 'Poppins', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--cream-bg);
+      color: var(--text-dark);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, .brand-name {
+      font-family: 'Playfair Display', Georgia, serif;
+      color: var(--green-deep);
+      line-height: 1.2;
+    }
+
+    img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 1.25rem;
+    }
+
+    .section {
+      padding: 3.5rem 0;
+    }
+
+    .section-alt {
+      background-color: var(--cream-warm);
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 620px;
+      margin: 0 auto 2.25rem;
+    }
+
+    .section-eyebrow {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 0.45rem;
+    }
+
+    .section-title {
+      font-size: 1.85rem;
+      margin-bottom: 0.6rem;
+    }
+
+    .section-subtitle {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.8rem 1.5rem;
+      border-radius: var(--radius-pill);
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.92rem;
+      font-weight: 600;
+      cursor: pointer;
+      border: 2px solid transparent;
+      transition: transform var(--transition), background-color var(--transition), box-shadow var(--transition), border-color var(--transition);
+      text-align: center;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-primary {
+      background-color: var(--green-deep);
+      color: #FFFFFF;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--green-mid);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .btn-whatsapp {
+      background-color: var(--whatsapp-green);
+      color: #FFFFFF;
+      box-shadow: 0 6px 18px rgba(31, 175, 89, 0.28);
+    }
+
+    .btn-whatsapp:hover {
+      background-color: var(--whatsapp-green-dark);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px rgba(31, 175, 89, 0.35);
+    }
+
+    .btn-outline {
+      background-color: transparent;
+      color: var(--green-deep);
+      border-color: var(--green-deep);
+    }
+
+    .btn-outline:hover {
+      background-color: var(--green-deep);
+      color: #FFFFFF;
+      transform: translateY(-2px);
+    }
+
+    .icon-sm {
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+    }
+
+    /* Gentle Fade-In Animation */
+    .reveal {
+      opacity: 1;
+      transform: translateY(0);
+      transition: opacity 0.65s ease, transform 0.65s ease;
+    }
+
+    .js-ready .reveal:not(.is-visible) {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+
+    /* =========================================================
+       1. STICKY TOP BAR
+       ========================================================= */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background-color: rgba(250, 246, 238, 0.94);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      padding: 0.8rem 0;
+    }
+
+    .brand-link {
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+    }
+
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--green-deep), var(--green-mid));
+      border: 1.5px solid var(--gold);
+      display: grid;
+      place-items: center;
+      color: var(--gold-light);
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+      font-size: 1rem;
+      flex-shrink: 0;
+    }
+
+    .brand-name {
+      font-size: 1.2rem;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+    }
+
+    .topbar-nav {
+      display: none;
+    }
+
+    .topbar-btn {
+      padding: 0.58rem 1rem;
+      font-size: 0.82rem;
+    }
+
+    /* =========================================================
+       2. HERO SECTION
+       ========================================================= */
+    .hero {
+      padding: 2.25rem 0 3.25rem;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2rem;
+      align-items: center;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      background-color: var(--green-soft);
+      color: var(--green-deep);
+      border: 1px solid rgba(15, 61, 46, 0.14);
+      padding: 0.35rem 0.9rem;
+      border-radius: var(--radius-pill);
+      font-size: 0.78rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+    }
+
+    .hero-badge-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background-color: var(--gold);
+    }
+
+    .hero-title {
+      font-size: 2.35rem;
+      margin-bottom: 0.9rem;
+      letter-spacing: -0.01em;
+    }
+
+    .hero-title span {
+      color: var(--gold);
+    }
+
+    .hero-text {
+      font-size: 1rem;
+      color: var(--text-muted);
+      margin-bottom: 1.65rem;
+      max-width: 520px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+    }
+
+    .hero-actions .btn {
+      width: 100%;
+    }
+
+    .hero-media {
+      position: relative;
+    }
+
+    .hero-image-wrap {
+      border-radius: 22px;
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+      border: 4px solid #FFFFFF;
+      aspect-ratio: 4 / 3;
+      background-color: var(--cream-warm);
+    }
+
+    .hero-image-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .hero-floating-tag {
+      position: absolute;
+      bottom: 14px;
+      left: 14px;
+      background: rgba(255, 255, 255, 0.95);
+      padding: 0.65rem 1rem;
+      border-radius: var(--radius-sm);
+      box-shadow: var(--shadow-md);
+      border-left: 3px solid var(--gold);
+    }
+
+    .hero-floating-tag strong {
+      display: block;
+      font-size: 0.85rem;
+      color: var(--green-deep);
+    }
+
+    .hero-floating-tag span {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+    }
+
+    /* =========================================================
+       3. TRUST STRIP
+       ========================================================= */
+    .trust-strip {
+      background-color: var(--green-deep);
+      color: #FFFFFF;
+      padding: 1.5rem 0;
+      border-top: 2px solid var(--gold);
+      border-bottom: 2px solid var(--gold);
+    }
+
+    .trust-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.15rem;
+    }
+
+    .trust-item {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      font-size: 0.85rem;
+      font-weight: 500;
+    }
+
+    .trust-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background-color: rgba(200, 159, 69, 0.16);
+      color: var(--gold-light);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    /* =========================================================
+       4. PRODUCT CATALOGUE (8 PRODUCTS)
+       ========================================================= */
+    .product-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+
+    .product-card {
+      background-color: var(--cream-card);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 1px solid var(--border-soft);
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      transition: transform var(--transition), box-shadow var(--transition);
+    }
+
+    .product-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .product-img-box {
+      position: relative;
+      aspect-ratio: 4 / 5;
+      overflow: hidden;
+      background-color: var(--cream-warm);
+    }
+
+    .product-img-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+      transition: transform 0.5s ease;
+    }
+
+    .product-card:hover .product-img-box img {
+      transform: scale(1.04);
+    }
+
+    .product-tag {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      background-color: rgba(15, 61, 46, 0.88);
+      color: var(--gold-light);
+      font-size: 0.72rem;
+      font-weight: 600;
+      padding: 0.25rem 0.65rem;
+      border-radius: var(--radius-pill);
+    }
+
+    .product-body {
+      padding: 1.15rem;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .product-name {
+      font-size: 1.15rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .product-desc {
+      font-size: 0.83rem;
+      color: var(--text-muted);
+      margin-bottom: 0.85rem;
+      flex: 1;
+    }
+
+    .product-price {
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--green-deep);
+      margin-bottom: 0.9rem;
+    }
+
+    .product-btn {
+      width: 100%;
+      padding: 0.72rem 1rem;
+      font-size: 0.88rem;
+    }
+
+    /* =========================================================
+       5. WHY CHOOSE US
+       ========================================================= */
+    .features-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.35rem;
+    }
+
+    .feature-card {
+      background-color: var(--cream-card);
+      border-radius: var(--radius-md);
+      padding: 1.75rem 1.4rem;
+      border: 1px solid var(--border-soft);
+      box-shadow: var(--shadow-sm);
+      text-align: center;
+    }
+
+    .feature-icon {
+      width: 54px;
+      height: 54px;
+      margin: 0 auto 1rem;
+      border-radius: 50%;
+      background-color: var(--green-soft);
+      color: var(--green-deep);
+      border: 1.5px solid var(--gold);
+      display: grid;
+      place-items: center;
+    }
+
+    .feature-card h3 {
+      font-size: 1.2rem;
+      margin-bottom: 0.45rem;
+    }
+
+    .feature-card p {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    /* =========================================================
+       6. CUSTOMER REVIEWS
+       ========================================================= */
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.35rem;
+    }
+
+    .review-card {
+      background-color: var(--cream-card);
+      border-radius: var(--radius-md);
+      padding: 1.6rem;
+      border: 1px solid var(--border-soft);
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .stars {
+      color: var(--gold);
+      font-size: 1.05rem;
+      letter-spacing: 0.1em;
+      margin-bottom: 0.75rem;
+    }
+
+    .review-quote {
+      font-size: 0.93rem;
+      color: var(--text-dark);
+      margin-bottom: 1.1rem;
+      font-style: italic;
+    }
+
+    .reviewer {
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+      border-top: 1px solid var(--border-soft);
+      padding-top: 0.85rem;
+    }
+
+    .reviewer-avatar {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background-color: var(--green-deep);
+      color: var(--gold-light);
+      font-weight: 600;
+      font-size: 0.85rem;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .reviewer-name {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--green-deep);
+      display: block;
+    }
+
+    .reviewer-loc {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    /* =========================================================
+       7. HOW TO ORDER (3 STEPS)
+       ========================================================= */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.35rem;
+    }
+
+    .step-card {
+      background-color: var(--cream-card);
+      border-radius: var(--radius-md);
+      padding: 1.7rem 1.4rem;
+      border: 1px solid var(--border-soft);
+      box-shadow: var(--shadow-sm);
+      position: relative;
+      text-align: center;
+    }
+
+    .step-number {
+      width: 42px;
+      height: 42px;
+      margin: 0 auto 0.9rem;
+      border-radius: 50%;
+      background-color: var(--green-deep);
+      color: var(--gold-light);
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+      font-size: 1.15rem;
+      display: grid;
+      place-items: center;
+      border: 2px solid var(--gold);
+    }
+
+    .step-card h3 {
+      font-size: 1.18rem;
+      margin-bottom: 0.45rem;
+    }
+
+    .step-card p {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    /* =========================================================
+       8. CONTACT SECTION
+       ========================================================= */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.75rem;
+      align-items: stretch;
+    }
+
+    .contact-card {
+      background-color: var(--cream-card);
+      border-radius: var(--radius-md);
+      padding: 1.75rem;
+      border: 1px solid var(--border-soft);
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 1.25rem;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.85rem;
+    }
+
+    .contact-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      background-color: var(--green-soft);
+      color: var(--green-deep);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .contact-item h3 {
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.95rem;
+      font-weight: 600;
+      margin-bottom: 0.15rem;
+    }
+
+    .contact-item p,
+    .contact-item a {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    .contact-item a:hover {
+      color: var(--green-deep);
+      text-decoration: underline;
+    }
+
+    .map-wrap {
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 1px solid var(--border-soft);
+      box-shadow: var(--shadow-sm);
+      min-height: 290px;
+      background-color: var(--cream-warm);
+      position: relative;
+    }
+
+    .map-wrap iframe {
+      width: 100%;
+      height: 100%;
+      min-height: 290px;
+      border: 0;
+      display: block;
+    }
+
+    /* =========================================================
+       9. FOOTER
+       ========================================================= */
+    .footer {
+      background-color: var(--green-deep);
+      color: #EAE4D7;
+      padding: 2.5rem 0 5rem; /* Extra bottom padding so floating WA button doesn't cover text on mobile */
+      text-align: center;
+      border-top: 3px solid var(--gold);
+    }
+
+    .footer-brand {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: #FFFFFF;
+      margin-bottom: 0.35rem;
+    }
+
+    .footer-tagline {
+      font-size: 0.85rem;
+      color: #C7D4CE;
+      margin-bottom: 1.25rem;
+    }
+
+    .social-links {
+      display: flex;
+      justify-content: center;
+      gap: 0.9rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .social-btn {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background-color: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(200, 159, 69, 0.45);
+      color: #FFFFFF;
+      display: grid;
+      place-items: center;
+      transition: background-color var(--transition), transform var(--transition);
+    }
+
+    .social-btn:hover {
+      background-color: var(--gold);
+      color: var(--green-deep);
+      transform: translateY(-2px);
+    }
+
+    .footer-divider {
+      height: 1px;
+      background-color: rgba(255, 255, 255, 0.14);
+      max-width: 420px;
+      margin: 0 auto 1rem;
+    }
+
+    .footer-credit {
+      font-size: 0.82rem;
+      color: var(--gold-light);
+      font-weight: 500;
+    }
+
+    .footer-copy {
+      font-size: 0.76rem;
+      color: #A8B8B1;
+      margin-top: 0.3rem;
+    }
+
+    /* =========================================================
+       FLOATING WHATSAPP BUTTON
+       ========================================================= */
+    .floating-wa {
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      z-index: 120;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background-color: var(--whatsapp-green);
+      color: #FFFFFF;
+      padding: 0.82rem 1.15rem;
+      border-radius: var(--radius-pill);
+      font-size: 0.88rem;
+      font-weight: 600;
+      box-shadow: 0 10px 26px rgba(15, 61, 46, 0.28);
+      transition: transform var(--transition), background-color var(--transition);
+    }
+
+    .floating-wa:hover {
+      background-color: var(--whatsapp-green-dark);
+      transform: translateY(-3px);
+    }
+
+    .floating-wa svg {
+      width: 22px;
+      height: 22px;
+      flex-shrink: 0;
+    }
+
+    /* =========================================================
+       RESPONSIVE BREAKPOINTS (TABLET & DESKTOP)
+       ========================================================= */
+    @media (min-width: 580px) {
+      .hero-actions .btn {
+        width: auto;
+      }
+
+      .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .topbar-btn {
+        padding: 0.65rem 1.25rem;
+        font-size: 0.88rem;
+      }
+    }
+
+    @media (min-width: 820px) {
+      .section {
+        padding: 4.75rem 0;
+      }
+
+      .section-title {
+        font-size: 2.35rem;
+      }
+
+      .topbar-nav {
+        display: flex;
+        align-items: center;
+        gap: 1.6rem;
+        font-size: 0.9rem;
+        font-weight: 500;
+        color: var(--text-dark);
+      }
+
+      .topbar-nav a:hover {
+        color: var(--gold);
+      }
+
+      .hero {
+        padding: 3.5rem 0 4.5rem;
+      }
+
+      .hero-grid {
+        grid-template-columns: 1.05fr 0.95fr;
+        gap: 3rem;
+      }
+
+      .hero-title {
+        font-size: 3.3rem;
+      }
+
+      .hero-image-wrap {
+        aspect-ratio: 4 / 4.3;
+      }
+
+      .trust-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+
+      .features-grid,
+      .reviews-grid,
+      .steps-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .contact-grid {
+        grid-template-columns: 1fr 1.25fr;
+      }
+
+      .footer {
+        padding: 3rem 0 2.5rem;
+      }
+    }
+
+    @media (min-width: 1060px) {
+      .product-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- =========================================================
+       1. STICKY TOP BAR
+       CHANGE BRAND NAME BELOW
+       ========================================================= -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#top" class="brand-link" aria-label="Your Brand Home">
+        <!-- CHANGE INITIALS & BRAND NAME HERE -->
+        <span class="brand-mark">YB</span>
+        <span class="brand-name">Your Brand</span>
+      </a>
+
+      <nav class="topbar-nav" aria-label="Primary Navigation">
+        <a href="#collection">Collection</a>
+        <a href="#why-us">Why Us</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#how-to-order">How to Order</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a href="#" class="btn btn-whatsapp topbar-btn js-wa-link" data-wa-message="Hello Your Brand, I would like to place an order.">
+        <svg class="icon-sm" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.77 14.02c-.24.68-1.41 1.3-1.95 1.38-.5.07-1.13.1-1.83-.12-.43-.13-.98-.32-1.69-.62-2.97-1.28-4.91-4.27-5.06-4.47-.15-.2-1.21-1.61-1.21-3.07 0-1.46.76-2.18 1.03-2.48.27-.3.59-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.25.59.84 2.05.91 2.2.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.45.52-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.05 1.13 1.01 2.09 1.32 2.39 1.47.3.15.47.13.65-.07.18-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.81 2.03.96.3.15.5.22.57.35.07.13.07.73-.17 1.41z"/>
+        </svg>
+        <span>Order on WhatsApp</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- =========================================================
+         2. HERO SECTION
+         ========================================================= -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="hero-badge">
+            <span class="hero-badge-dot"></span>
+            <!-- CHANGE LOCATION TAG IF NEEDED -->
+            <span>Maiduguri’s Curated Fashion Boutique</span>
+          </div>
+          <h1 class="hero-title">Dress Well. <span>Look Your Best.</span></h1>
+          <p class="hero-text">
+            Timeless Nigerian traditional attire, modest Abayas, and bespoke-quality ready-to-wear outfits crafted from breathable, premium fabrics—delivered right to your doorstep in Maiduguri.
+          </p>
+          <div class="hero-actions">
+            <a href="#collection" class="btn btn-primary">Shop Collection</a>
+            <a href="#" class="btn btn-whatsapp js-wa-link" data-wa-message="Hello Your Brand, I would like to chat about your fashion collection.">
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.77 14.02c-.24.68-1.41 1.3-1.95 1.38-.5.07-1.13.1-1.83-.12-.43-.13-.98-.32-1.69-.62-2.97-1.28-4.91-4.27-5.06-4.47-.15-.2-1.21-1.61-1.21-3.07 0-1.46.76-2.18 1.03-2.48.27-.3.59-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.25.59.84 2.05.91 2.2.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.45.52-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.05 1.13 1.01 2.09 1.32 2.39 1.47.3.15.47.13.65-.07.18-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.81 2.03.96.3.15.5.22.57.35.07.13.07.73-.17 1.41z"/>
+              </svg>
+              <span>Chat on WhatsApp</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-media reveal">
+          <div class="hero-image-wrap">
+            <!-- CHANGE HERO IMAGE URL HERE -->
+            <img
+              src="https://images.unsplash.com/photo-1761370571873-5d869310d731?auto=format&fit=crop&w=1200&q=80"
+              alt="Fashion boutique clothing racks with curated Nigerian outfits"
+              fetchpriority="high"
+            />
+          </div>
+          <div class="hero-floating-tag">
+            <strong>New Arrivals In Stock</strong>
+            <span>Same-day dispatch across Maiduguri</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3. TRUST STRIP (4 ITEMS)
+         ========================================================= -->
+    <section class="trust-strip" aria-label="Store Guarantees">
+      <div class="container trust-grid">
+        <div class="trust-item">
+          <span class="trust-icon" aria-hidden="true">
+            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="1" y="3" width="15" height="13" rx="2"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/>
+            </svg>
+          </span>
+          <span>Fast Delivery in Maiduguri</span>
+        </div>
+
+        <div class="trust-item">
+          <span class="trust-icon" aria-hidden="true">
+            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+            </svg>
+          </span>
+          <span>Quality Fabrics</span>
+        </div>
+
+        <div class="trust-item">
+          <span class="trust-icon" aria-hidden="true">
+            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2"/><path d="M6 12h.01M18 12h.01"/>
+            </svg>
+          </span>
+          <span>Pay on Delivery</span>
+        </div>
+
+        <div class="trust-item">
+          <span class="trust-icon" aria-hidden="true">
+            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"/>
+            </svg>
+          </span>
+          <span>Easy Returns</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. PRODUCT CATALOGUE (8 PRODUCTS)
+         CHANGE PRODUCT IMAGES, NAMES, DESCRIPTIONS & PRICES BELOW
+         ========================================================= -->
+    <section id="collection" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Our Collection</span>
+          <h2 class="section-title">Handpicked Styles for Every Occasion</h2>
+          <p class="section-subtitle">Tap “Order on WhatsApp” on any outfit to confirm your size, color, and delivery address in seconds.</p>
+        </div>
+
+        <div class="product-grid">
+
+          <!-- Product 1: Men's Senator Wear -->
+          <article class="product-card reveal">
+            <div class="product-img-box">
+              <!-- CHANGE IMAGE URL HERE -->
+              <img src="https://images.unsplash.com/photo-1795437723879-96141fb22752?auto=format&fit=crop&w=800&q=80" alt="Men’s Senator Wear" loading="lazy" />
+              <span class="product-tag">Bestseller</span>
+            </div>
+            <div class="product-body">
+              <h3 class="product-name">Men’s Senator Wear</h3>
+              <p class="product-desc">Crisp tailored cashmere-blend 2-piece with clean collar detailing.</p>
+              <!-- CHANGE PRICE HERE -->
+              <p class="product-price">₦28,000</p>
+              <a href="#" class="btn btn-whatsapp product-btn js-wa-order" data-product="Men’s Senator Wear" data-price="₦28,000">
+                Order on WhatsApp
+              </a>
+            </div>
+          </article>
+
+          <!-- Product 2: Ankara Gown -->
+          <article class="product-card reveal">
+            <div class="product-img-box">
+              <!-- CHANGE IMAGE URL HERE -->
+              <img src="https://images.unsplash.com/photo-1793140997357-959e7462593c?auto=format&fit=crop&w=800&q=80" alt="Ankara Gown" loading="lazy" />
+              <span class="product-tag">New In</span>
+            </div>
+            <div class="product-body">
+              <h3 class="product-name">Ankara Gown</h3>
+              <p class="product-desc">Vibrant 100% wax-print tailored maxi dress for weddings and outings.</p>
+              <!-- CHANGE PRICE HERE -->
+              <p class="product-price">₦22,000</p>
+              <a href="#" class="btn btn-whatsapp product-btn js-wa-order" data-product="Ankara Gown" data-price="₦22,000">
+                Order on WhatsApp
+              </a>
+            </div>
+          </article>
+
+          <!-- Product 3: Abaya -->
+          <article class="product-card reveal">
+            <div class="product-img-box">
+              <!-- CHANGE IMAGE URL HERE -->
+              <img src="https://images.unsplash.com/photo-1792277872668-4eb2a7310d35?auto=format&fit=crop&w=800&q=80" alt="Embroidered Abaya" loading="lazy" />
+              <span class="product-tag">Modest Chic</span>
+            </div>
+            <div class="product-body">
+              <h3 class="product-name">Abaya</h3>
+              <p class="product-desc">Flowing luxury Nida fabric with delicate embroidery and matching shawl.</p>
+              <!-- CHANGE PRICE HERE -->
+              <p class="product-price">₦25,000</p>
+              <a href="#" class="btn btn-whatsapp product-btn js-wa-order" data-product="Abaya" data-price="₦25,000">
+                Order on WhatsApp
+              </a>
+            </div>
+          </article>
+
+          <!-- Product 4: Kaftan -->
+          <article class="product-card reveal">
+            <div class="product-img-box">
+              <!-- CHANGE IMAGE URL HERE -->
+              <img src="https://images.unsplash.com/photo-1776880470432-141435e80e0b?auto=format&fit=crop&w=800&q=80" alt="Classic Kaftan" loading="lazy" />
+            </div>
+            <div class="product-body">
+              <h3 class="product-name">Kaftan</h3>
+              <p class="product-desc">Breathable polished cotton kaftan finished for Jummah & celebrations.</p>
+              <!-- CHANGE PRICE HERE -->
+              <p class="product-price">₦32,000</p>
+              <a href="#" class="btn btn-whatsapp product-btn js-wa-order" data-product="Kaftan" data-price="₦32,000">
+                Order on WhatsApp
+              </a>
+            </div>
+          </article>
+
+          <!-- Product 5: Agbada -->
+          <article class="product-card reveal">
+            <div class="product-img-box">
+              <!-- CHANGE IMAGE URL HERE -->
+              <img src="https://images.unsplash.com/photo-1785612515281-078771bccd37?auto=format&fit=crop&w=800&q=80" alt="Royal Agbada" loading="lazy" />
+              <span class="product-tag">Signature</span>
+            </div>
+            <div class="product-body">
+              <h3 class="product-name">Agbada</h3>
+              <p class="product-desc">Three-piece traditional Agbada with rich embroidery on premium guinea.</p>
+              <!-- CHANGE PRICE HERE -->
+              <p class="product-price">₦45,000</p>
+              <a href="#" class="btn btn-whatsapp product-btn js-wa-order" data-product="Agbada" data-price="₦45,000">
+                Order on WhatsApp
+              </a>
+            </div>
+          </article>
+
+          <!-- Product 6: Ladies Two-Piece -->
+          <article class="product-card reveal">
+            <div class="product-img-box">
+              <!-- CHANGE IMAGE URL HERE -->
+              <img src="https://images.unsplash.com/photo-1789028152737-68c07f8d86e5?auto=format&fit=crop&w=800&q=80" alt="Ladies Two-Piece Set" loading="lazy" />
+            </div>
+            <div class="product-body">
+              <h3 class="product-name">Ladies Two-Piece</h3>
+              <p class="product-desc">Effortless matching top and wide-leg trousers for smart everyday wear.</p>
+              <!-- CHANGE PRICE HERE -->
+              <p class="product-price">₦18,500</p>
+              <a href="#" class="btn btn-whatsapp product-btn js-wa-order" data-product="Ladies Two-Piece" data-price="₦18,500">
+                Order on WhatsApp
+              </a>
+            </div>
+          </article>
+
+          <!-- Product 7: Children's Wear -->
+          <article class="product-card reveal">
+            <div class="product-img-box">
+              <!-- CHANGE IMAGE URL HERE -->
+              <img src="https://images.unsplash.com/photo-1791774023186-b4d8e9674faa?auto=format&fit=crop&w=800&q=80" alt="Children’s Wear" loading="lazy" />
+            </div>
+            <div class="product-body">
+              <h3 class="product-name">Children’s Wear</h3>
+              <p class="product-desc">Soft, skin-friendly native and casual outfits for boys and girls (ages 2–12).</p>
+              <!-- CHANGE PRICE HERE -->
+              <p class="product-price">₦12,000</p>
+              <a href="#" class="btn btn-whatsapp product-btn js-wa-order" data-product="Children’s Wear" data-price="₦12,000">
+                Order on WhatsApp
+              </a>
+            </div>
+          </article>
+
+          <!-- Product 8: Hijab Set -->
+          <article class="product-card reveal">
+            <div class="product-img-box">
+              <!-- CHANGE IMAGE URL HERE -->
+              <img src="https://images.unsplash.com/photo-1793149216402-2ac91487bd14?auto=format&fit=crop&w=800&q=80" alt="Chiffon & Jersey Hijab Set" loading="lazy" />
+              <span class="product-tag">Value Pack</span>
+            </div>
+            <div class="product-body">
+              <h3 class="product-name">Hijab Set</h3>
+              <p class="product-desc">Set of 3 lightweight, non-slip chiffon & jersey hijabs with matching undercap.</p>
+              <!-- CHANGE PRICE HERE -->
+              <p class="product-price">₦8,500</p>
+              <a href="#" class="btn btn-whatsapp product-btn js-wa-order" data-product="Hijab Set" data-price="₦8,500">
+                Order on WhatsApp
+              </a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         5. WHY CHOOSE US (3 POINTS)
+         ========================================================= -->
+    <section id="why-us" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Why Choose Us</span>
+          <h2 class="section-title">Crafted for Comfort, Tailored for Class</h2>
+          <p class="section-subtitle">Every piece at Your Brand is checked for neat stitching, lasting color, and confident fit.</p>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20.24 12.24a6 6 0 0 0-8.49-8.49L5 10.5V19h8.5z"/><line x1="16" y1="8" x2="2" y2="22"/><line x1="17.5" y1="15" x2="9" y2="15"/>
+              </svg>
+            </div>
+            <h3>Authentic, Breathable Fabrics</h3>
+            <p>We select genuine Ankara, Nida, cashmere, and guinea brocade suited for Maiduguri’s warm weather.</p>
+          </div>
+
+          <div class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/>
+              </svg>
+            </div>
+            <h3>Zero Risk Pay on Delivery</h3>
+            <p>Inspect your outfit when our dispatch rider arrives anywhere in Maiduguri before paying.</p>
+          </div>
+
+          <div class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+              </svg>
+            </div>
+            <h3>Same-Day Dispatch</h3>
+            <p>Orders confirmed before 3:00 PM are delivered the very same day across town with quick size swaps.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         6. CUSTOMER REVIEWS (3 TESTIMONIALS)
+         ========================================================= -->
+    <section id="reviews" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Customer Love</span>
+          <h2 class="section-title">Trusted by Shoppers Across Maiduguri</h2>
+          <p class="section-subtitle">Real feedback from customers who love our fabrics, finishing, and fast service.</p>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card reveal">
+            <div>
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p class="review-quote">“I ordered the black and green Abaya via WhatsApp in the morning and got it by afternoon in Old GRA. The fabric feels so luxurious.”</p>
+            </div>
+            <div class="reviewer">
+              <span class="reviewer-avatar">AB</span>
+              <div>
+                <span class="reviewer-name">Amina Bukar</span>
+                <span class="reviewer-loc">Old GRA, Maiduguri</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card reveal">
+            <div>
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p class="review-quote">“The Men’s Senator Wear fit me cleanly right out of the bag. Being able to pay on delivery gave me full peace of mind.”</p>
+            </div>
+            <div class="reviewer">
+              <span class="reviewer-avatar">IL</span>
+              <div>
+                <span class="reviewer-name">Ibrahim Lawan</span>
+                <span class="reviewer-loc">Damboa Road, Maiduguri</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card reveal">
+            <div>
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p class="review-quote">“Bought an Ankara Gown and Hijab Set for my sister’s wedding. Everyone kept asking where I shopped from!”</p>
+            </div>
+            <div class="reviewer">
+              <span class="reviewer-avatar">FM</span>
+              <div>
+                <span class="reviewer-name">Fatima Modu</span>
+                <span class="reviewer-loc">Bulumkutu, Maiduguri</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         7. HOW TO ORDER (3 STEPS)
+         ========================================================= -->
+    <section id="how-to-order" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Simple & Fast</span>
+          <h2 class="section-title">How to Order in 3 Easy Steps</h2>
+          <p class="section-subtitle">No complicated checkout forms—just pick your style and message us directly.</p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card reveal">
+            <div class="step-number">1</div>
+            <h3>Choose</h3>
+            <p>Browse our collection above and pick the outfit, style, or set that matches your occasion.</p>
+          </div>
+
+          <div class="step-card reveal">
+            <div class="step-number">2</div>
+            <h3>Message us on WhatsApp</h3>
+            <p>Tap “Order on WhatsApp” to send your pre-filled order message and share your size & location.</p>
+          </div>
+
+          <div class="step-card reveal">
+            <div class="step-number">3</div>
+            <h3>Get it delivered</h3>
+            <p>Sit back while our rider delivers to your home or office in Maiduguri—pay on delivery!</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         8. CONTACT SECTION
+         CHANGE ADDRESS, PHONE, HOURS & GOOGLE MAPS EMBED BELOW
+         ========================================================= -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Visit or Reach Us</span>
+          <h2 class="section-title">Our Boutique in Maiduguri</h2>
+          <p class="section-subtitle">Walk in for fittings and fabric viewing, or send us a quick message anytime.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card reveal">
+            <div class="contact-item">
+              <div class="contact-icon" aria-hidden="true">
+                <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+                </svg>
+              </div>
+              <div>
+                <h3>Boutique Address</h3>
+                <!-- CHANGE SHOP ADDRESS HERE -->
+                <p>No. 14 Damboa Road, Opposite Old GRA Gate, Maiduguri, Borno State</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon" aria-hidden="true">
+                <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+              </div>
+              <div>
+                <h3>Phone & WhatsApp</h3>
+                <!-- CHANGE DISPLAY PHONE NUMBER HERE (WHATSAPP LINK IS CONTROLLED IN SCRIPT) -->
+                <p><a href="tel:+2349064277477">+234 906 427 7477</a></p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon" aria-hidden="true">
+                <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+                </svg>
+              </div>
+              <div>
+                <h3>Opening Hours</h3>
+                <!-- CHANGE OPENING HOURS HERE -->
+                <p>Mon – Sat: 9:00 AM – 7:00 PM<br/>Sunday: 12:00 PM – 5:00 PM</p>
+              </div>
+            </div>
+
+            <div>
+              <a href="#" class="btn btn-whatsapp js-wa-link" data-wa-message="Hello Your Brand, I would like directions or to visit your boutique in Maiduguri.">
+                Message Us on WhatsApp
+              </a>
+            </div>
+          </div>
+
+          <!-- GOOGLE MAPS EMBED PLACEHOLDER (REPLACE src WITH YOUR EXACT SHOP GOOGLE MAPS EMBED URL) -->
+          <div class="map-wrap reveal">
+            <iframe
+              title="Your Brand Boutique Location in Maiduguri"
+              src="https://maps.google.com/maps?q=Maiduguri,%20Borno,%20Nigeria&t=&z=13&ie=UTF8&iwloc=&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen>
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================================================
+       9. FOOTER
+       ========================================================= -->
+  <footer class="footer">
+    <div class="container">
+      <!-- CHANGE BRAND NAME HERE -->
+      <div class="footer-brand">Your Brand</div>
+      <p class="footer-tagline">Curated Fashion & Modest Wear in Maiduguri, Nigeria</p>
+
+      <div class="social-links" aria-label="Social Media">
+        <!-- CHANGE INSTAGRAM LINK HERE -->
+        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Instagram">
+          <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+          </svg>
+        </a>
+
+        <!-- CHANGE FACEBOOK LINK HERE -->
+        <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Facebook">
+          <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+          </svg>
+        </a>
+
+        <a href="#" class="social-btn js-wa-link" data-wa-message="Hello Your Brand, I found your website and would like to inquire." aria-label="WhatsApp">
+          <svg class="icon-sm" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.77 14.02c-.24.68-1.41 1.3-1.95 1.38-.5.07-1.13.1-1.83-.12-.43-.13-.98-.32-1.69-.62-2.97-1.28-4.91-4.27-5.06-4.47-.15-.2-1.21-1.61-1.21-3.07 0-1.46.76-2.18 1.03-2.48.27-.3.59-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.25.59.84 2.05.91 2.2.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.45.52-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.05 1.13 1.01 2.09 1.32 2.39 1.47.3.15.47.13.65-.07.18-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.81 2.03.96.3.15.5.22.57.35.07.13.07.73-.17 1.41z"/>
+          </svg>
+        </a>
+      </div>
+
+      <div class="footer-divider"></div>
+      <p class="footer-credit">Website by Umar, UAH TechTube</p>
+      <p class="footer-copy">&copy; <span id="year"></span> Your Brand. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       FLOATING WHATSAPP BUTTON
+       ========================================================= -->
+  <a href="#" class="floating-wa js-wa-link" data-wa-message="Hello Your Brand, I would like to place an order." aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.77 14.02c-.24.68-1.41 1.3-1.95 1.38-.5.07-1.13.1-1.83-.12-.43-.13-.98-.32-1.69-.62-2.97-1.28-4.91-4.27-5.06-4.47-.15-.2-1.21-1.61-1.21-3.07 0-1.46.76-2.18 1.03-2.48.27-.3.59-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.25.59.84 2.05.91 2.2.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.45.52-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.05 1.13 1.01 2.09 1.32 2.39 1.47.3.15.47.13.65-.07.18-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.81 2.03.96.3.15.5.22.57.35.07.13.07.73-.17 1.41z"/>
+    </svg>
+    <span>WhatsApp</span>
+  </a>
+
+  <!-- =========================================================
+       JAVASCRIPT: SINGLE PHONE NUMBER VARIABLE & ANIMATIONS
+       ========================================================= -->
+  <script>
+    // =========================================================
+    // CHANGE WHATSAPP PHONE NUMBER HERE (no '+' sign, no spaces)
+    // Example: "2349064277477"
+    // =========================================================
+    const WHATSAPP_NUMBER = "2349064277477";
+
+    (function () {
+      function buildWhatsAppUrl(message) {
+        return "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(message);
+      }
+
+      // Attach pre-filled WhatsApp links to all 8 product order buttons
+      document.querySelectorAll(".js-wa-order").forEach(function (button) {
+        var product = button.getAttribute("data-product") || "item";
+        var price = button.getAttribute("data-price") || "";
+        var message = "Hello, I want to order the " + product + (price ? " for " + price : "") + ".";
+        button.setAttribute("href", buildWhatsAppUrl(message));
+        button.setAttribute("target", "_blank");
+        button.setAttribute("rel", "noopener noreferrer");
+      });
+
+      // Attach WhatsApp links to general CTA buttons (top bar, hero, contact, footer, floating button)
+      document.querySelectorAll(".js-wa-link").forEach(function (button) {
+        var message = button.getAttribute("data-wa-message") || "Hello, I want to order from Your Brand.";
+        button.setAttribute("href", buildWhatsAppUrl(message));
+        button.setAttribute("target", "_blank");
+        button.setAttribute("rel", "noopener noreferrer");
+      });
+
+      // Dynamic copyright year
+      var yearEl = document.getElementById("year");
+      if (yearEl) {
+        yearEl.textContent = new Date().getFullYear();
+      }
+
+      // Gentle fade-in animations on scroll
+      if ("IntersectionObserver" in window) {
+        document.documentElement.classList.add("js-ready");
+        var observer = new IntersectionObserver(function (entries, obs) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("is-visible");
+              obs.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12 });
+
+        document.querySelectorAll(".reveal").forEach(function (el) {
+          observer.observe(el);
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
